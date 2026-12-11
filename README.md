@@ -63,11 +63,6 @@
 
 A mobile app concept that helps users discover photographers, explore packages and book photography sessions.
 
-**2. ORU.MEMORYY – Travel Website**
-
-A travel-focused website concept showcasing destinations and travel experiences across India.
-
----
 
 ### 📊 GitHub Statistics
 
